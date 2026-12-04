@@ -1,0 +1,8 @@
+pyrogram==2.0.106
+py-tgcalls==2.1.0
+yt-dlp
+pytube
+pillow
+imageio-ffmpeg
+python-dotenv
+aiofiles
