@@ -6,3 +6,4 @@ pillow
 imageio-ffmpeg
 python-dotenv
 aiofiles
+tgcrypto  # ✅ Ye line add karo
