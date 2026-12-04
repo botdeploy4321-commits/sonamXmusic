@@ -1,0 +1,11 @@
+# Fonts hamesha stylish rahenge
+STREAM_STARTED = "🔴 ᴛʜᴇ ʀᴇǫᴜᴇꜱᴛᴇᴅ ꜱᴛʀᴇᴀᴍ ꜱᴛᴀʀᴛᴇᴅ"
+TITLE = "➤ ᴛɪᴛʟᴇ : {}"
+DURATION = "➤ ᴅᴜʀᴀᴛɪᴏɴ : {} ᴍɪɴᴜᴛᴇꜱ"
+REQUESTED_BY = "➤ ʀᴇǫᴜᴇꜱᴛᴇᴅ ʙʏ : {}"
+PROCESSING = "Just wait baby! 💗 Finding your song... 🔍🎶"
+QUEUE_ADDED = "ᴀᴅᴅᴇᴅ ᴛᴏ ǫᴜᴇᴜᴇ: {}\n\nᴛɪᴛʟᴇ: {}\nᴅᴜʀᴀᴛɪᴏɴ: {}\nʀᴇǫᴜᴇꜱᴛᴇᴅ ʙʏ: {}"
+PAUSED = "ꜱᴛʀᴇᴀᴍ ᴘᴀᴜꜱᴇᴅ ʙʏ {}"
+RESUMED = "ꜱᴛʀᴇᴀᴍ ʀᴇꜱᴜᴍᴇᴅ ʙʏ {}"
+SKIPPED = "ꜱᴋɪᴘᴘᴇᴅ ʙʏ {}"
+ENDED = "✅ Qᴜᴇᴜᴇ ꜰɪɴɪꜱʜᴇᴅ.\n\nꜱᴛʀᴇᴀᴍ ᴇɴᴅᴇᴅ ᴀᴜᴛᴏᴍᴀᴛɪᴄᴀʟʟʏ."
