@@ -1,74 +1,71 @@
-<h1 align="center">🎵 Sonam B Music 🎵</h1>
+<!-- ===== NEON ANIMATED HEADER ===== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=SONAM%20B%20MUSIC&fontSize=60&fontAlignY=40&animation=blinking&fontColor=FF00FF" />
+</div>
 
 <p align="center">
-  <img src="https://files.catbox.moe/wcscth.jpg" width="400" height="200" />
+  <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=30&duration=4000&pause=800&color=00FFFF&center=true&vCenter=true&width=600&lines=Turn+Up+The+Bass+%F0%9F%94%8A;Non-Stop+Vibes+Only+%F0%9F%8E%A7;Crazy+Boy+In+The+House+%E2%9A%A1;Let+The+Music+Take+Over+%F0%9F%92%96" />
 </p>
 
-<h3 align="center">🚀 A Premium Telegram Music Bot 🚀</h3>
+<div align="center">
+  <img src="https://files.catbox.moe/wcscth.jpg" width="500" style="border-radius: 15px; border: 2px solid #FF00FF; box-shadow: 0 0 25px #00FFFF;" />
+</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=435&lines=Play+Your+Favorite+Songs;In+Voice+Chat+%F0%9F%8E%B5;Seamless+Controls+%E2%8F%B8;Stylish+UI+%E2%9C%A8" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://railway.app/"><img src="https://img.shields.io/badge/Deploy-Railway-blueviolet?style=for-the-badge&logo=railway" alt="Railway"></a>
-  <a href="https://python.org/"><img src="https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python" alt="Python"></a>
-  <a href="https://github.com/"><img src="https://img.shields.io/badge/Open%20Source-Yes-brightgreen?style=for-the-badge" alt="Open Source"></a>
-</p>
+<br>
 
 ---
 
-## ✨ Features
+<!-- ===== FEATURES AS NEON CARDS ===== -->
+<h2 align="center">🔥 <span style="color: #FF00FF;">CRAZY FEATURES</span> 🔥</h2>
 
-- 🎶 **Play Music** in Voice Chat
-- 🎛 **Inline Controls** (Pause, Resume, Seek, Skip, Stop)
-- 🖼 **Custom Thumbnails** with your Logo
-- 🚀 **Fast Download** (yt-dlp)
-- 🛡 **Admin Commands** (`/reboot`, `/reload`, `/auth`, etc.)
-- 📢 **Broadcast System**
-- 🎨 **Beautiful Small Caps Fonts**
-
----
-
-## ⚙️ Environment Variables
-
-Create a `.env` file or set these in Railway:
-
-| Variable | Description |
-|----------|-------------|
-| `API_ID` | Main Bot's API ID |
-| `API_HASH` | Main Bot's API Hash |
-| `BOT_TOKEN` | Main Bot Token from BotFather |
-| `STRING_SESSION` | Assistant Account Session String |
-| `OWNER_ID` | Your Telegram User ID |
-
----
-
-## 🚀 Deploy on Railway
-
-1. Fork this repo.
-2. Create a new project on [Railway](https://railway.app/).
-3. Deploy from GitHub and set the variables.
-4. Add a **Dockerfile** (already included).
-5. Wait for build & deploy.
-
----
-
-## 📜 Commands
-
-| Command | Description |
-|---------|-------------|
-| `/play [song]` | Play audio in VC |
-| `/pause` | Pause stream |
-| `/resume` | Resume stream |
-| `/seek [sec]` | Seek audio |
-| `/skip` | Skip to next |
-| `/end` | Stop & leave |
-| `/reboot` | Restart bot (owner only) |
-| `/reload` | Reload plugins (owner only) |
+<div align="center">
+  <table border="0">
+    <tr>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/play-button-circled.png" width="60"/><br>
+        <b>⚡ Instant Play</b><br>
+        <sub><code>/play</code> do, VC join karke gaana bajayega</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/headphones.png" width="60"/><br>
+        <b>🎧 Processing Vibe</b><br>
+        <sub><i>"Just wait baby! 💗 Finding your song..."</i></sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/tune.png" width="60"/><br>
+        <b>🎛 Inline Controls</b><br>
+        <sub>Pause, Resume, Seek, Skip, Stop, Replay</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/image.png" width="60"/><br>
+        <b>🖼 Custom Thumbnails</b><br>
+        <sub>Custom image + stylish player card</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/font.png" width="60"/><br>
+        <b>✍️ Small Caps Fonts</b><br>
+        <sub>Premium <code>ꜱᴍᴀʟʟ ᴄᴀᴘꜱ</code> fonts</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/admin-settings-male.png" width="60"/><br>
+        <b>🛡 Admin Power</b><br>
+        <sub><code>/reboot</code>, <code>/reload</code>, <code>/broadcast</code></sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=Made%20with%20%E2%9D%A4%EF%B8%8F%20by%20Zaid&fontSize=30" />
-</p>
+<!-- ===== ENV VARIABLES ===== -->
+<h2 align="center">⚙️ <span style="color: #00FFFF;">ENVIRONMENT VARIABLES</span> ⚙️</h2>
+
+```env
+API_ID=1234567
+API_HASH=your_api_hash
+BOT_TOKEN=your_bot_token
+STRING_SESSION=your_session_string
+OWNER_ID=123456789
+LOG_CHANNEL=-1001234567890
