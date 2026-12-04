@@ -8,10 +8,10 @@ class Config:
     API_HASH = os.getenv("API_HASH", "")
     BOT_TOKEN = os.getenv("BOT_TOKEN", "")
     STRING_SESSION = os.getenv("STRING_SESSION", "")
-    OWNER_ID = int(os.getenv("OWNER_ID", 0))
+    OWNER_ID = int(os.getenv("OWNER_ID", "7790607144"))
     LOG_CHANNEL = int(os.getenv("LOG_CHANNEL", "-1003401639448"))
-    THUMB_URL = "https://files.catbox.moe/wcscth.jpg"  # Tumhari image link
+    MONGO_DB_URI = os.getenv("MONGO_DB_URI", "") # Naya add kiya
+    THUMB_URL = "https://files.catbox.moe/wcscth.jpg"
 
-# Check karo ki variables set hain
 if not all([Config.API_ID, Config.API_HASH, Config.BOT_TOKEN, Config.STRING_SESSION, Config.OWNER_ID]):
     print("⚠️ .env variables missing! Railway variables check karo.")
