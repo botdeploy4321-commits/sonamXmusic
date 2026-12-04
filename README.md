@@ -1,6 +1,6 @@
 <!-- ===== NEON ANIMATED HEADER ===== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=SONAM%20B%20MUSIC&fontSize=60&fontAlignY=40&animation=blinking&fontColor=FF00FF" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=SONAM%20X%20MUSIC&fontSize=60&fontAlignY=40&animation=blinking&fontColor=FF00FF" />
 </div>
 
 <p align="center">
